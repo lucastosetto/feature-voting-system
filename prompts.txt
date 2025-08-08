@@ -1,5 +1,45 @@
 For each prompt I give you, write to a file prompts.txt, so I can audit the work.
 
+---
+
+**Prompt**: Please read the repo to understand the context and what we have implemented. I am switching to Cursor because my Claude Code usage limit was reached.
+
+**Response**: I have thoroughly analyzed the Feature Voting System repository and understand the complete implementation. Here's what has been built:
+
+## Project Overview
+This is a full-stack feature voting system built for a Meta CTO AI Developer interview challenge, consisting of:
+
+### Backend (Node.js/Express + TypeScript + Prisma + SQLite)
+- **Architecture**: Clean layered architecture with Controllers → Services → Repositories → Database
+- **API Endpoints**: 
+  - `GET /api/features` - List all features sorted by votes DESC
+  - `POST /api/features` - Create new feature
+  - `POST /api/features/:id/vote` - Vote for a feature
+  - `GET /api/features/:id` - Get specific feature
+  - `DELETE /api/features/:id` - Delete feature
+- **Database**: SQLite with Prisma ORM, single `Feature` model with id, title, description, votes, createdAt
+- **Testing**: Jest setup with unit and integration tests
+
+### iOS App (SwiftUI)
+- **Architecture**: MVVM with ObservableObject pattern
+- **Key Components**:
+  - `NetworkManager`: Centralized API client using async/await
+  - `FeatureListView`: Main list with pull-to-refresh and voting
+  - `AddFeatureView`: Modal form for creating features
+  - `Models.swift`: Data models with proper Codable implementation
+- **Features**: Real-time voting, automatic sorting, error handling, loading states
+
+### Current Implementation Status
+✅ Complete backend API with proper error handling
+✅ iOS app with full CRUD functionality
+✅ Database persistence with SQLite
+✅ Real-time vote updates and sorting
+✅ Pull-to-refresh functionality
+✅ Comprehensive error handling
+✅ Clean code organization and TypeScript setup
+
+The system is fully functional and ready for use. The user can start the backend with `npm start` in the backend directory and run the iOS app in Xcode simulator.
+
 Please analyze this codebase and create a CLAUDE.md file, which will be given to future instances of Claude Code to operate in this repository.
             
 What to add:
@@ -151,3 +191,29 @@ This is looking good, let's commit those changes
 
 Prompt 40:
 Now we need ot add automated tests: unit and integration for backend and mobile (also add UI tests for mobile)
+
+Prompt 41:
+You need to make sure all tests pass
+
+Prompt 42:
+Please analyze this codebase and create a CLAUDE.md file, which will be given to future instances of Claude Code to operate in this repository.
+            
+What to add:
+1. Commands that will be commonly used, such as how to build, lint, and run tests. Include the necessary commands to develop in this codebase, such as how to run a single test.
+2. High-level code architecture and structure so that future instances can be productive more quickly. Focus on the "big picture" architecture that requires reading multiple files to understand
+
+Usage notes:
+- If there's already a CLAUDE.md, suggest improvements to it.
+- When you make the initial CLAUDE.md, do not repeat yourself and do not include obvious instructions like "Provide helpful error messages to users", "Write unit tests for all new utilities", "Never include sensitive information (API keys, tokens) in code or commits" 
+- Avoid listing every component or file structure that can be easily discovered
+- Don't include generic development practices
+- If there are Cursor rules (in .cursor/rules/ or .cursorrules) or Copilot rules (in .github/copilot-instructions.md), make sure to include the important parts.
+- If there is a README.md, make sure to include the important parts. 
+- Do not make up information such as "Common Development Tasks", "Tips for Development", "Support and Documentation" unless this is expressly included in other files that you read.
+- Be sure to prefix the file with the following text:
+
+```
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+```

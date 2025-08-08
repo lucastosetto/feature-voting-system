@@ -13,7 +13,7 @@ export function createApp() {
   app.use(cors());
   app.use(express.json());
   
-  // Initialize dependencies
+  // Initialize dependencies - use environment DATABASE_URL if provided
   const prisma = new PrismaClient();
   const featureRepository = new FeatureRepository(prisma);
   const featureService = new FeatureService(featureRepository);
