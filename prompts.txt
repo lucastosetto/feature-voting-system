@@ -148,3 +148,6 @@ Please create those
 
 Prompt 39:
 This is looking good, let's commit those changes
+
+Prompt 40:
+Now we need ot add automated tests: unit and integration for backend and mobile (also add UI tests for mobile)
