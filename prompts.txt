@@ -1,0 +1,92 @@
+For each prompt I give you, write to a file prompts.txt, so I can audit the work.
+
+Please analyze this codebase and create a CLAUDE.md file, which will be given to future instances of Claude Code to operate in this repository.
+            
+What to add:
+1. Commands that will be commonly used, such as how to build, lint, and run tests. Include the necessary commands to develop in this codebase, such as how to run a single test.
+2. High-level code architecture and structure so that future instances can be productive more quickly. Focus on the "big picture" architecture that requires reading multiple files to understand
+
+Usage notes:
+- If there's already a CLAUDE.md, suggest improvements to it.
+- When you make the initial CLAUDE.md, do not repeat yourself and do not include obvious instructions like "Provide helpful error messages to users", "Write unit tests for all new utilities", "Never include sensitive information (API keys, tokens) in code or commits" 
+- Avoid listing every component or file structure that can be easily discovered
+- Don't include generic development practices
+- If there are Cursor rules (in .cursor/rules/ or .cursorrules) or Copilot rules (in .github/copilot-instructions.md), make sure to include the important parts.
+- If there is a README.md, make sure to include the important parts. 
+- Do not make up information such as "Common Development Tasks", "Tips for Development", "Support and Documentation" unless this is expressly included in other files that you read.
+- Be sure to prefix the file with the following text:
+
+```
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+```
+
+Prompt 2:
+For each prompt I give you, write to a file prompts.txt, so I can audit the work.
+
+Prompt 3:
+I had some issues while setting up the environment before, so let's start fresh.
+
+Prompt 4:
+Carefully read assignment.pdf file to understand the requirements about what we will build. Send me a short summary of what you understood and a few guidelines you would choose to meet the acceptance criteria, focused on the time we have. Send me which tools would you use and why, justifying your responses based on what you read.
+
+Prompt 5:
+Pay attention to this requirement related to frontend: "A frontend UI: CHOOSE ONE native mobile: iOS or Android"
+
+Prompt 6:
+Let's proceed with iOS. I think we have all set. First of all, send me a bullet point list of the steps we will follow so I can review.
+
+Prompt 7:
+Sounds good. This porject will be called "Feature Voting System", so create a feature-voting-system directory and cd to it. This is where you will do all the work.
+
+Prompt 8:
+Yes, let's move on
+
+Prompt 9:
+[Request interrupted by user for tool use]You are taking long to execute the API requests, seems that something went wrong.
+
+Prompt 10:
+[Request interrupted by user]Before proceeding with the mobile development. Is everything ok with the backend?
+
+Prompt 11:
+I noticed you didn't initialize the git repository in /feature-voting-system directory, so please do the following:\
+\
+1. Create a new direcotry within this one to move the backend implementation.\
+2. Initialize git repository\
+3. Add a .gitignore file and add node_modules\
+4. Commit changes so far
+
+Prompt 12:
+Please always use convenitonal commits
+
+Prompt 13:
+Yes, please create it under feature-voting-system/mobile/ios/ directory
+
+Prompt 14:
+Yes, please
+
+Prompt 15:
+[Request interrupted by user for tool use]Seems that the request is taking so long, can you try again? In case it takes more than 30 seconds to complete this basic test, please stop and check for possible issues.
+
+Prompt 16:
+Let's test in Xcode simulator
+
+Prompt 17:
+How can I open the smulator to test?
+
+Prompt 18:
+let's install Xcode then
+
+Prompt 19:
+let's go with xcode-select --install
+
+Prompt 20:
+[Request interrupted by user]I need to visualize our results, so let's focus on fixing the xcode installation
+
+Prompt 21:
+I am downloading it, meanwhile, let's do somt clean-up:\
+1. Remove the test-demo.sh file\
+2. Make sure that node modules are being ignored by git\
+3. Move the outer directories/files from outside feature-voting-system directory to inside it.\
+4. I didn't find CLAUDE.md file, so run init to create it.
