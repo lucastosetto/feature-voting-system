@@ -90,3 +90,24 @@ I am downloading it, meanwhile, let's do somt clean-up:\
 2. Make sure that node modules are being ignored by git\
 3. Move the outer directories/files from outside feature-voting-system directory to inside it.\
 4. I didn't find CLAUDE.md file, so run init to create it.
+
+Prompt 22:
+Cool, now XCode is installed, please explain how I can run the app locally
+
+Prompt 23:
+Please add this, along with other instructions to run the app locally in a README.md file. Also make sure to add a short project summary and a guideline about how the project is structured. From now one, for every change, you'll need ot review documentation and update, but only if needed, we don't need to document every single change.
+
+Prompt 24:
+While I'm setting up XCode, I feel we shjould improve the bacvkend architecture a bit, as now we have it all in a single file. Let's add Prisma ORM to handle the database parts and use Clean Architecture to structure the project.
+
+Prompt 25:
+[Request interrupted by user]This command is taking too long, please try again
+
+Prompt 26:
+[Request interrupted by user for tool use]Is everything ok with backend?
+
+Prompt 27:
+[Request interrupted by user for tool use]I see the "server running message", but you are taking too long to respond. Are you facing any issue?
+
+Prompt 28:
+Let's commit those changes then
