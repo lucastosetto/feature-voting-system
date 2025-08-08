@@ -5,11 +5,11 @@ struct Feature: Codable, Identifiable {
     let title: String
     let description: String?
     let votes: Int
-    let created_at: String?
+    let createdAt: String?
     
     enum CodingKeys: String, CodingKey {
         case id, title, description, votes
-        case created_at = "created_at"
+        case createdAt = "created_at"
     }
 }
 

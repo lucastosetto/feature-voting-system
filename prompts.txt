@@ -111,3 +111,40 @@ Prompt 27:
 
 Prompt 28:
 Let's commit those changes then
+
+Prompt 29:
+Let's run the simulator
+
+Prompt 30:
+I saw this error:\
+\
+The project 'FeatureVoting' is damaged and cannot be opened due to a parse error. Examine the project file for invalid edits or unresolved source control conflicts.
+
+Path: /Users/lucas/Documents/Projects/Interview Tests/Meta CTO/feature-voting-system/mobile/ios/FeatureVoting.xcodeproj
+
+Prompt 31:
+[Request interrupted by user]No, I do have full XCode installed, I just need you to guide me on how to open it and execute the simulator.
+
+Prompt 32:
+Try to create form CLI first
+
+Prompt 33:
+[Request interrupted by user]I think I should probably do it. PLease send instructions again
+
+Prompt 34:
+Here is what I have. I have pened XCode -> Simulator and then clicked on the play button in XCode, but I still see the build error. On the simulator I see the iPhone home screen.
+
+Prompt 35:
+This problem was solvewd and build was successful. But it seems to be trying to connect with my iPhone rather than the simulator.
+
+Prompt 36:
+Simulator is running, but I can only see a white screen with a "Hello world" message.
+
+Prompt 37:
+Please check the mobile/ios directory to make sure this is ok
+
+Prompt 38:
+Please create those
+
+Prompt 39:
+This is looking good, let's commit those changes
